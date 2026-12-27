@@ -1,0 +1,518 @@
+[gd_scene format=3 uid="uid://dtyly2h7m58sj"]
+
+[ext_resource type="Script" uid="uid://ccc7hbfgwvkxc" path="res://bad/player.gd" id="1_4757o"]
+[ext_resource type="Script" uid="uid://xlyrervkj28d" path="res://bad/scene.gd" id="1_sk7ka"]
+[ext_resource type="Script" uid="uid://ccd5yjfqlj3vn" path="res://bad/ball_spawner.gd" id="2_51ym2"]
+[ext_resource type="Script" uid="uid://bpibpl1t38htc" path="res://bad/hoop.gd" id="4_day2g"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_j3yc3"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oivo2"]
+sky_top_color = Color(0.6345433, 0.9260777, 0.97788244, 1)
+sky_horizon_color = Color(1, 0.7529412, 0.8235294, 1)
+ground_bottom_color = Color(0.0020047617, 0.47583318, 0.60333395, 1)
+ground_horizon_color = Color(1, 0.7529412, 0.8235294, 1)
+
+[sub_resource type="Sky" id="Sky_ktrg7"]
+sky_material = SubResource("ProceduralSkyMaterial_oivo2")
+
+[sub_resource type="Environment" id="Environment_oivo2"]
+background_mode = 2
+sky = SubResource("Sky_ktrg7")
+ambient_light_color = Color(0.66852796, 0.88286144, 0.9999998, 1)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2q0hq"]
+rough = true
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_j3yc3"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_j3yc3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j3yc3"]
+albedo_color = Color(0.3458324, 0.6810851, 0.88526714, 1)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_35wq6"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_j3yc3"]
+size = Vector3(20, 1, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ktrg7"]
+albedo_color = Color(0.05712749, 0.6302733, 0.8816405, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4757o"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_51ym2"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_sk7ka"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_day2g"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_j3yc3"]
+top_radius = 1.0
+bottom_radius = 0.8
+height = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p6cox"]
+albedo_color = Color(0.05712749, 0.6302733, 0.8816405, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_35wq6"]
+height = 1.0
+radius = 1.0
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_j3yc3"]
+height = 2.5
+radius = 8.5
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_p6cox"]
+height = 1.0
+radius = 1.5
+
+[sub_resource type="QuadMesh" id="QuadMesh_35wq6"]
+size = Vector2(2, 2)
+
+[node name="bad_scene" type="Node3D" unique_id=1824563924]
+script = ExtResource("1_sk7ka")
+
+[node name="hud" type="CanvasLayer" parent="." unique_id=566850175]
+
+[node name="MarginContainer" type="MarginContainer" parent="hud" unique_id=875487047]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="right_side" type="VBoxContainer" parent="hud/MarginContainer" unique_id=1401433967]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 20
+
+[node name="pause" type="Button" parent="hud/MarginContainer/right_side" unique_id=1478252831]
+custom_minimum_size = Vector2(50, 50)
+custom_maximum_size = Vector2(50, 50)
+layout_mode = 2
+text = "X"
+
+[node name="pocket" type="VBoxContainer" parent="hud/MarginContainer/right_side" unique_id=1757033882]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="icon" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=27065229]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon2" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1692045477]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon3" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1340644304]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon4" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1296466907]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon5" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1590972788]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon6" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=393561139]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon7" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=281419047]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon8" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1153085565]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon9" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1171467865]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="icon10" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1394869863]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="left_side" type="VBoxContainer" parent="hud/MarginContainer" unique_id=1095218413]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="red" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=1531528380]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/red" unique_id=1536840597]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.69803923, 0.13333334, 0.13333334, 1)
+
+[node name="red_label" type="Label" parent="hud/MarginContainer/left_side/red" unique_id=470024154]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="green" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=89707453]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/green" unique_id=1367711313]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.20392157, 0.45490196, 0.2, 1)
+
+[node name="green_label" type="Label" parent="hud/MarginContainer/left_side/green" unique_id=2075991705]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="orange" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=1436705449]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/orange" unique_id=1408779550]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 0.43529412, 0.23529412, 1)
+
+[node name="orange_label" type="Label" parent="hud/MarginContainer/left_side/orange" unique_id=1692176875]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="yellow" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=1895092510]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/yellow" unique_id=1648174343]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 0.75686276, 0.02745098, 1)
+
+[node name="yellow_label" type="Label" parent="hud/MarginContainer/left_side/yellow" unique_id=452238004]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="pause" type="VBoxContainer" parent="hud" unique_id=1073333198]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.0
+offset_top = -116.0
+offset_right = 61.0
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="hud/pause" unique_id=1025813902]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "ПАУЗА"
+
+[node name="back" type="Button" parent="hud/pause" unique_id=178273842]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Назад"
+
+[node name="reset" type="Button" parent="hud/pause" unique_id=441069475]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Сброс"
+
+[node name="exit" type="Button" parent="hud/pause" unique_id=1199467187]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Выход"
+
+[node name="player" type="CharacterBody3D" parent="." unique_id=1290602587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 17)
+collision_layer = 2
+script = ExtResource("1_4757o")
+speed = 12.0
+jump_velocity = 4.2
+camera_sensitivity = 0.2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=1902375865]
+shape = SubResource("CapsuleShape3D_j3yc3")
+
+[node name="Camera3D" type="Camera3D" parent="player" unique_id=662684033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="RayCast3D" type="RayCast3D" parent="player/Camera3D" unique_id=411318834]
+target_position = Vector3(0, 0, -5)
+collision_mask = 3
+
+[node name="CanvasLayer" type="Control" parent="player/Camera3D" unique_id=1354316550]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="player/Camera3D/CanvasLayer" unique_id=1988221408]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.5
+offset_top = -1.5
+offset_right = 1.5
+offset_bottom = 1.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="throw_spot" type="Marker3D" parent="player/Camera3D" unique_id=1651595439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -0.29999995, -0.5)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=385597283]
+environment = SubResource("Environment_oivo2")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=47895400]
+transform = Transform3D(0.8405158, 0.27428025, -0.46722963, 0, 0.86238617, 0.50625104, 0.541787, -0.425512, 0.72484916, 0, 7.685425, 0)
+light_color = Color(1, 0.84530526, 0.49425542, 1)
+sky_mode = 1
+
+[node name="statics" type="Node3D" parent="." unique_id=433362896]
+
+[node name="floor" type="StaticBody3D" parent="statics" unique_id=820938540]
+collision_layer = 3
+physics_material_override = SubResource("PhysicsMaterial_2q0hq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="statics/floor" unique_id=546920339]
+shape = SubResource("WorldBoundaryShape3D_j3yc3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="statics/floor" unique_id=781641759]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
+mesh = SubResource("PlaneMesh_j3yc3")
+surface_material_override/0 = SubResource("StandardMaterial3D_j3yc3")
+
+[node name="bounds" type="StaticBody3D" parent="statics" unique_id=179592366]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="statics/bounds" unique_id=1329817384]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -20, 0, 0)
+shape = SubResource("WorldBoundaryShape3D_35wq6")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="statics/bounds" unique_id=174877263]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 20, 0, 0)
+shape = SubResource("WorldBoundaryShape3D_35wq6")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="statics/bounds" unique_id=461454808]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, 1, -1, -4.371139e-08, 0, 4.371139e-08, -1, -4.371139e-08, 0, 0, 20)
+shape = SubResource("WorldBoundaryShape3D_35wq6")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="statics/bounds" unique_id=206009022]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0, 0, -20)
+shape = SubResource("WorldBoundaryShape3D_35wq6")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="pool" type="StaticBody3D" parent="statics" unique_id=1156065139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="statics/pool" unique_id=25787557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.75)
+mesh = SubResource("BoxMesh_j3yc3")
+surface_material_override/0 = SubResource("StandardMaterial3D_ktrg7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="statics/pool" unique_id=654925411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.75)
+shape = SubResource("ConcavePolygonShape3D_4757o")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="statics/pool" unique_id=1198974990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.75)
+mesh = SubResource("BoxMesh_j3yc3")
+surface_material_override/0 = SubResource("StandardMaterial3D_ktrg7")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="statics/pool" unique_id=994760407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.75)
+shape = SubResource("ConcavePolygonShape3D_51ym2")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="statics/pool" unique_id=1791292859]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.75, 0, 0)
+mesh = SubResource("BoxMesh_j3yc3")
+surface_material_override/0 = SubResource("StandardMaterial3D_ktrg7")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="statics/pool" unique_id=1772207014]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.75, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_sk7ka")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="statics/pool" unique_id=1066003253]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.75, 0, 0)
+mesh = SubResource("BoxMesh_j3yc3")
+surface_material_override/0 = SubResource("StandardMaterial3D_ktrg7")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="statics/pool" unique_id=1643646861]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.75, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_day2g")
+
+[node name="postament" type="StaticBody3D" parent="statics" unique_id=2083944444]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="statics/postament" unique_id=105683946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 17)
+mesh = SubResource("CylinderMesh_j3yc3")
+surface_material_override/0 = SubResource("StandardMaterial3D_p6cox")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="statics/postament" unique_id=636758602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49999952, 17)
+shape = SubResource("CylinderShape3D_35wq6")
+
+[node name="ball_spawner" type="Area3D" parent="." unique_id=2141405142]
+script = ExtResource("2_51ym2")
+green = 500
+red = 500
+orange = 500
+yellow = 500
+
+[node name="area" type="CollisionShape3D" parent="ball_spawner" unique_id=1868139066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+shape = SubResource("CylinderShape3D_j3yc3")
+debug_color = Color(0.7706806, 0, 0.34710264, 0.41960785)
+
+[node name="balls" type="Node3D" parent="." unique_id=151931626]
+
+[node name="hoops" type="Node3D" parent="." unique_id=697117297]
+
+[node name="hoop" type="Area3D" parent="hoops" unique_id=481743671]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -16, 6, 16)
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("4_day2g")
+colour = "red"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop" unique_id=160041096]
+transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CylinderShape3D_p6cox")
+debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
+
+[node name="mesh" type="MeshInstance3D" parent="hoops/hoop/CollisionShape3D" unique_id=1507812334]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
+mesh = SubResource("QuadMesh_35wq6")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop" unique_id=517539153]
+
+[node name="hoop2" type="Area3D" parent="hoops" unique_id=876312699]
+transform = Transform3D(-0.57357645, 0, 0.819152, 0, 1, 0, -0.819152, 0, -0.57357645, 16, 6, 16)
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("4_day2g")
+colour = "green"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop2" unique_id=1623674470]
+transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CylinderShape3D_p6cox")
+debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
+
+[node name="mesh" type="MeshInstance3D" parent="hoops/hoop2/CollisionShape3D" unique_id=780707522]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
+mesh = SubResource("QuadMesh_35wq6")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop2" unique_id=1718696275]
+
+[node name="hoop3" type="Area3D" parent="hoops" unique_id=1681448054]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -16, 6, -16)
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("4_day2g")
+colour = "yellow"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop3" unique_id=1450558075]
+transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CylinderShape3D_p6cox")
+debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
+
+[node name="mesh" type="MeshInstance3D" parent="hoops/hoop3/CollisionShape3D" unique_id=1707923809]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
+mesh = SubResource("QuadMesh_35wq6")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop3" unique_id=1660519439]
+
+[node name="hoop4" type="Area3D" parent="hoops" unique_id=1731167850]
+transform = Transform3D(-0.5735764, 0, -0.81915194, 0, 1, 0, 0.81915194, 0, -0.5735764, 16, 6, -16)
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("4_day2g")
+colour = "orange"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop4" unique_id=1664547433]
+transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CylinderShape3D_p6cox")
+debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
+
+[node name="mesh" type="MeshInstance3D" parent="hoops/hoop4/CollisionShape3D" unique_id=632597998]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
+mesh = SubResource("QuadMesh_35wq6")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop4" unique_id=1641901991]
+
+[connection signal="pressed" from="hud/MarginContainer/right_side/pause" to="." method="_on_pause_pressed"]
+[connection signal="pressed" from="hud/pause/back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="hud/pause/reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="hud/pause/exit" to="." method="_on_exit_pressed"]
+[connection signal="body_entered" from="hoops/hoop" to="hoops/hoop" method="_on_body_entered"]
+[connection signal="body_entered" from="hoops/hoop2" to="hoops/hoop2" method="_on_body_entered"]
+[connection signal="body_entered" from="hoops/hoop3" to="hoops/hoop3" method="_on_body_entered"]
+[connection signal="body_entered" from="hoops/hoop4" to="hoops/hoop4" method="_on_body_entered"]
