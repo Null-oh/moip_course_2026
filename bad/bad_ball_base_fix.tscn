@@ -1,8 +1,9 @@
-[gd_scene format=3 uid="uid://c5urkb7vos4jn"]
+[gd_scene format=3 uid="uid://pb6ua4xb60ht"]
 
-[ext_resource type="Script" uid="uid://wpfdtcatkemj" path="res://scripts/ball_base.gd" id="1_cj5wc"]
+[ext_resource type="Script" uid="uid://cqdb7c45h7oos" path="res://bad/bad_ball_base.gd" id="1_78hur"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_p6cox"]
+rough = true
 bounce = 0.4
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_35wq6"]
@@ -17,14 +18,13 @@ height = 0.2
 radial_segments = 24
 rings = 24
 
-[sub_resource type="BoxMesh" id="BoxMesh_j3yc3"]
-size = Vector3(0.2, 0.2, 0.2)
-
-[node name="BallBase" type="RigidBody3D" unique_id=1319761984]
+[node name="bad_ball_base" type="RigidBody3D" unique_id=1319761984]
 collision_layer = 2
-collision_mask = 6
+collision_mask = 3
 physics_material_override = SubResource("PhysicsMaterial_p6cox")
-script = ExtResource("1_cj5wc")
+linear_damp = 1.5
+angular_damp = 0.5
+script = ExtResource("1_78hur")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1228921931]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
@@ -36,10 +36,3 @@ visibility_range_begin_margin = 1.0
 visibility_range_end = 100.0
 visibility_range_end_margin = 1.0
 mesh = SubResource("SphereMesh_j3yc3")
-
-[node name="cube_mesh" type="MeshInstance3D" parent="." unique_id=1054035401]
-visibility_range_begin = 40.0
-visibility_range_begin_margin = 1.0
-visibility_range_end = 100.0
-visibility_range_end_margin = 1.0
-mesh = SubResource("BoxMesh_j3yc3")

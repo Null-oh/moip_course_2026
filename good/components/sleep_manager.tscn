@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cdht2y484nl87"]
+
+[ext_resource type="Script" uid="uid://cd2n4otr0jog1" path="res://good/components/sleep_manager.gd" id="1_ffs5q"]
+
+[node name="SleepManager" type="Node" unique_id=2116305885]
+script = ExtResource("1_ffs5q")

@@ -104,9 +104,12 @@ func _on_exit_pressed() -> void:
 	get_tree().change_scene_to_file("res://start.tscn")
 
 func _on_pause_pressed() -> void:
+	print("[bad scene] pause pressed")
 	pause.visible = !pause.visible
+	print("pause visible: ", pause.visible)
 	if pause.visible:
 		menu_switch.emit(false)
+	print("==========")
 
 func _on_back_pressed() -> void:
 	pause.visible = false

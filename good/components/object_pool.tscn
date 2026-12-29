@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://caolt43npos7x"]
+
+[ext_resource type="Script" uid="uid://cul7kfkwda1r2" path="res://good/components/object_pool.gd" id="1_lfvxx"]
+
+[node name="ObjectPool" type="Node" unique_id=1969133593 node_paths=PackedStringArray("safe")]
+script = ExtResource("1_lfvxx")
+safe = NodePath("safe")
+
+[node name="safe" type="Marker3D" parent="." unique_id=289699646]

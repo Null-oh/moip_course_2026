@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://cys1hrq72u2a8"]
+
+[ext_resource type="Script" uid="uid://bm1pdv384yyrx" path="res://good/good_hud.gd" id="1_pu4ql"]
+
+[node name="hud" type="CanvasLayer" unique_id=1310924797]
+script = ExtResource("1_pu4ql")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=813373587]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="right_side" type="VBoxContainer" parent="MarginContainer" unique_id=2065020764]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 20
+
+[node name="pause" type="Button" parent="MarginContainer/right_side" unique_id=1841734825]
+custom_minimum_size = Vector2(50, 50)
+custom_maximum_size = Vector2(50, 50)
+layout_mode = 2
+text = "X"
+
+[node name="pocket" type="VBoxContainer" parent="MarginContainer/right_side" unique_id=1584423049]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="icon" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=989739723]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon2" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=654651825]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon3" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=1673481496]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon4" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=2090885990]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon5" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=615194785]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon6" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=1505564970]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon7" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=785156171]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon8" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=1484984185]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon9" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=1532005055]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="icon10" type="ColorRect" parent="MarginContainer/right_side/pocket" unique_id=143220580]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.85882354, 0.85882354, 0.85882354, 0.37254903)
+
+[node name="left_side" type="VBoxContainer" parent="MarginContainer" unique_id=1729867828]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="red" type="HBoxContainer" parent="MarginContainer/left_side" unique_id=109481511]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/left_side/red" unique_id=617824597]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.69803923, 0.13333334, 0.13333334, 1)
+
+[node name="red_label" type="Label" parent="MarginContainer/left_side/red" unique_id=1959968640]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="green" type="HBoxContainer" parent="MarginContainer/left_side" unique_id=764378365]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/left_side/green" unique_id=1995927117]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0.20392157, 0.45490196, 0.2, 1)
+
+[node name="green_label" type="Label" parent="MarginContainer/left_side/green" unique_id=691430903]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="orange" type="HBoxContainer" parent="MarginContainer/left_side" unique_id=295236397]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/left_side/orange" unique_id=1038241567]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 0.43529412, 0.23529412, 1)
+
+[node name="orange_label" type="Label" parent="MarginContainer/left_side/orange" unique_id=259808814]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="yellow" type="HBoxContainer" parent="MarginContainer/left_side" unique_id=181978509]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/left_side/yellow" unique_id=740165711]
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 0.75686276, 0.02745098, 1)
+
+[node name="yellow_label" type="Label" parent="MarginContainer/left_side/yellow" unique_id=86632837]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "500/500"
+
+[node name="pause" type="VBoxContainer" parent="." unique_id=1315438783]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.0
+offset_top = -116.0
+offset_right = 61.0
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="pause" unique_id=1627522086]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "ПАУЗА"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="pause" unique_id=106863832]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 24
+text = "Дальность прорисовки"
+
+[node name="range" type="HSlider" parent="pause" unique_id=1306258968]
+layout_mode = 2
+min_value = 0.1
+max_value = 20.0
+step = 2.0
+value = 8.1
+
+[node name="back" type="Button" parent="pause" unique_id=79975416]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Назад"
+
+[node name="reset" type="Button" parent="pause" unique_id=445080297]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Сброс"
+
+[node name="exit" type="Button" parent="pause" unique_id=634770282]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Выход"
+
+[connection signal="pressed" from="MarginContainer/right_side/pause" to="." method="_on_pause_pressed"]
+[connection signal="drag_ended" from="pause/range" to="." method="_on_range_drag_ended"]
+[connection signal="pressed" from="pause/back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="pause/reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="pause/exit" to="." method="_on_exit_pressed"]

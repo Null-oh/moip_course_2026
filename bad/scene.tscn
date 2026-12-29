@@ -13,12 +13,12 @@ sky_horizon_color = Color(1, 0.7529412, 0.8235294, 1)
 ground_bottom_color = Color(0.0020047617, 0.47583318, 0.60333395, 1)
 ground_horizon_color = Color(1, 0.7529412, 0.8235294, 1)
 
-[sub_resource type="Sky" id="Sky_ktrg7"]
+[sub_resource type="Sky" id="Sky_day2g"]
 sky_material = SubResource("ProceduralSkyMaterial_oivo2")
 
 [sub_resource type="Environment" id="Environment_oivo2"]
 background_mode = 2
-sky = SubResource("Sky_ktrg7")
+sky = SubResource("Sky_day2g")
 ambient_light_color = Color(0.66852796, 0.88286144, 0.9999998, 1)
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2q0hq"]
@@ -74,12 +74,19 @@ radius = 1.5
 [sub_resource type="QuadMesh" id="QuadMesh_35wq6"]
 size = Vector2(2, 2)
 
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_day2g"]
+height = 1.0
+radius = 1.5
+
+[sub_resource type="QuadMesh" id="QuadMesh_ktrg7"]
+size = Vector2(2, 2)
+
 [node name="bad_scene" type="Node3D" unique_id=1824563924]
 script = ExtResource("1_sk7ka")
 
-[node name="hud" type="CanvasLayer" parent="." unique_id=566850175]
+[node name="hud" type="CanvasLayer" parent="." unique_id=1310924797]
 
-[node name="MarginContainer" type="MarginContainer" parent="hud" unique_id=875487047]
+[node name="MarginContainer" type="MarginContainer" parent="hud" unique_id=813373587]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -90,102 +97,102 @@ theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
-[node name="right_side" type="VBoxContainer" parent="hud/MarginContainer" unique_id=1401433967]
+[node name="right_side" type="VBoxContainer" parent="hud/MarginContainer" unique_id=2065020764]
 layout_mode = 2
 size_flags_horizontal = 8
 theme_override_constants/separation = 20
 
-[node name="pause" type="Button" parent="hud/MarginContainer/right_side" unique_id=1478252831]
+[node name="pause" type="Button" parent="hud/MarginContainer/right_side" unique_id=1841734825]
 custom_minimum_size = Vector2(50, 50)
 custom_maximum_size = Vector2(50, 50)
 layout_mode = 2
 text = "X"
 
-[node name="pocket" type="VBoxContainer" parent="hud/MarginContainer/right_side" unique_id=1757033882]
+[node name="pocket" type="VBoxContainer" parent="hud/MarginContainer/right_side" unique_id=1584423049]
 layout_mode = 2
 size_flags_vertical = 2
 theme_override_constants/separation = 15
 
-[node name="icon" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=27065229]
+[node name="icon" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=989739723]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon2" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1692045477]
+[node name="icon2" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=654651825]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon3" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1340644304]
+[node name="icon3" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1673481496]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon4" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1296466907]
+[node name="icon4" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=2090885990]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon5" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1590972788]
+[node name="icon5" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=615194785]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon6" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=393561139]
+[node name="icon6" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1505564970]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon7" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=281419047]
+[node name="icon7" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=785156171]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon8" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1153085565]
+[node name="icon8" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1484984185]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon9" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1171467865]
+[node name="icon9" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1532005055]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="icon10" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=1394869863]
+[node name="icon10" type="ColorRect" parent="hud/MarginContainer/right_side/pocket" unique_id=143220580]
 custom_minimum_size = Vector2(40, 40)
 custom_maximum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="left_side" type="VBoxContainer" parent="hud/MarginContainer" unique_id=1095218413]
+[node name="left_side" type="VBoxContainer" parent="hud/MarginContainer" unique_id=1729867828]
 layout_mode = 2
 size_flags_horizontal = 0
 theme_override_constants/separation = 10
 
-[node name="red" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=1531528380]
+[node name="red" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=109481511]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/red" unique_id=1536840597]
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/red" unique_id=617824597]
 custom_minimum_size = Vector2(20, 20)
 custom_maximum_size = Vector2(20, 20)
 layout_mode = 2
@@ -193,16 +200,16 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 color = Color(0.69803923, 0.13333334, 0.13333334, 1)
 
-[node name="red_label" type="Label" parent="hud/MarginContainer/left_side/red" unique_id=470024154]
+[node name="red_label" type="Label" parent="hud/MarginContainer/left_side/red" unique_id=1959968640]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "500/500"
 
-[node name="green" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=89707453]
+[node name="green" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=764378365]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/green" unique_id=1367711313]
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/green" unique_id=1995927117]
 custom_minimum_size = Vector2(20, 20)
 custom_maximum_size = Vector2(20, 20)
 layout_mode = 2
@@ -210,16 +217,16 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 color = Color(0.20392157, 0.45490196, 0.2, 1)
 
-[node name="green_label" type="Label" parent="hud/MarginContainer/left_side/green" unique_id=2075991705]
+[node name="green_label" type="Label" parent="hud/MarginContainer/left_side/green" unique_id=691430903]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "500/500"
 
-[node name="orange" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=1436705449]
+[node name="orange" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=295236397]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/orange" unique_id=1408779550]
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/orange" unique_id=1038241567]
 custom_minimum_size = Vector2(20, 20)
 custom_maximum_size = Vector2(20, 20)
 layout_mode = 2
@@ -227,16 +234,16 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 color = Color(1, 0.43529412, 0.23529412, 1)
 
-[node name="orange_label" type="Label" parent="hud/MarginContainer/left_side/orange" unique_id=1692176875]
+[node name="orange_label" type="Label" parent="hud/MarginContainer/left_side/orange" unique_id=259808814]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "500/500"
 
-[node name="yellow" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=1895092510]
+[node name="yellow" type="HBoxContainer" parent="hud/MarginContainer/left_side" unique_id=181978509]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/yellow" unique_id=1648174343]
+[node name="ColorRect" type="ColorRect" parent="hud/MarginContainer/left_side/yellow" unique_id=740165711]
 custom_minimum_size = Vector2(20, 20)
 custom_maximum_size = Vector2(20, 20)
 layout_mode = 2
@@ -244,12 +251,12 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 color = Color(1, 0.75686276, 0.02745098, 1)
 
-[node name="yellow_label" type="Label" parent="hud/MarginContainer/left_side/yellow" unique_id=452238004]
+[node name="yellow_label" type="Label" parent="hud/MarginContainer/left_side/yellow" unique_id=86632837]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "500/500"
 
-[node name="pause" type="VBoxContainer" parent="hud" unique_id=1073333198]
+[node name="pause" type="VBoxContainer" parent="hud" unique_id=1315438783]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -263,27 +270,27 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
 
-[node name="Label" type="Label" parent="hud/pause" unique_id=1025813902]
+[node name="Label" type="Label" parent="hud/pause" unique_id=1627522086]
 layout_mode = 2
 theme_override_font_sizes/font_size = 35
 text = "ПАУЗА"
 
-[node name="back" type="Button" parent="hud/pause" unique_id=178273842]
+[node name="back" type="Button" parent="hud/pause" unique_id=79975416]
 layout_mode = 2
 theme_override_font_sizes/font_size = 35
 text = "Назад"
 
-[node name="reset" type="Button" parent="hud/pause" unique_id=441069475]
+[node name="reset" type="Button" parent="hud/pause" unique_id=445080297]
 layout_mode = 2
 theme_override_font_sizes/font_size = 35
 text = "Сброс"
 
-[node name="exit" type="Button" parent="hud/pause" unique_id=1199467187]
+[node name="exit" type="Button" parent="hud/pause" unique_id=634770282]
 layout_mode = 2
 theme_override_font_sizes/font_size = 35
 text = "Выход"
 
-[node name="player" type="CharacterBody3D" parent="." unique_id=1290602587]
+[node name="player" type="CharacterBody3D" parent="." unique_id=1026710318]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 17)
 collision_layer = 2
 script = ExtResource("1_4757o")
@@ -291,17 +298,17 @@ speed = 12.0
 jump_velocity = 4.2
 camera_sensitivity = 0.2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=1902375865]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="player" unique_id=1041400205]
 shape = SubResource("CapsuleShape3D_j3yc3")
 
-[node name="Camera3D" type="Camera3D" parent="player" unique_id=662684033]
+[node name="Camera3D" type="Camera3D" parent="player" unique_id=1760301433]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-[node name="RayCast3D" type="RayCast3D" parent="player/Camera3D" unique_id=411318834]
+[node name="RayCast3D" type="RayCast3D" parent="player/Camera3D" unique_id=1393658105]
 target_position = Vector3(0, 0, -5)
 collision_mask = 3
 
-[node name="CanvasLayer" type="Control" parent="player/Camera3D" unique_id=1354316550]
+[node name="CanvasLayer" type="Control" parent="player/Camera3D" unique_id=1164708673]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -309,7 +316,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="player/Camera3D/CanvasLayer" unique_id=1988221408]
+[node name="ColorRect" type="ColorRect" parent="player/Camera3D/CanvasLayer" unique_id=47136557]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -323,8 +330,14 @@ offset_bottom = 1.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="throw_spot" type="Marker3D" parent="player/Camera3D" unique_id=1651595439]
+[node name="throw_spot" type="Marker3D" parent="player/Camera3D" unique_id=823893523]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -0.29999995, -0.5)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="player" unique_id=1747798070]
+light_color = Color(0.38431373, 1, 0.45882353, 1)
+shadow_enabled = true
+omni_range = 5.362
+omni_attenuation = -0.5
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=385597283]
 environment = SubResource("Environment_oivo2")
@@ -422,10 +435,10 @@ shape = SubResource("CylinderShape3D_35wq6")
 
 [node name="ball_spawner" type="Area3D" parent="." unique_id=2141405142]
 script = ExtResource("2_51ym2")
-green = 500
-red = 500
-orange = 500
-yellow = 500
+green = 550
+red = 550
+orange = 550
+yellow = 550
 
 [node name="area" type="CollisionShape3D" parent="ball_spawner" unique_id=1868139066]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
@@ -436,23 +449,23 @@ debug_color = Color(0.7706806, 0, 0.34710264, 0.41960785)
 
 [node name="hoops" type="Node3D" parent="." unique_id=697117297]
 
-[node name="hoop" type="Area3D" parent="hoops" unique_id=481743671]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -16, 6, 16)
+[node name="hoop" type="Area3D" parent="hoops" unique_id=1379211633]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -16, 6, 16)
 collision_layer = 3
 collision_mask = 3
 script = ExtResource("4_day2g")
 colour = "red"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop" unique_id=160041096]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop" unique_id=1518325638]
 transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("CylinderShape3D_p6cox")
 debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
 
-[node name="mesh" type="MeshInstance3D" parent="hoops/hoop/CollisionShape3D" unique_id=1507812334]
+[node name="mesh" type="MeshInstance3D" parent="hoops/hoop/CollisionShape3D" unique_id=1652085593]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
 mesh = SubResource("QuadMesh_35wq6")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop" unique_id=517539153]
+[node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop" unique_id=686894964]
 
 [node name="hoop2" type="Area3D" parent="hoops" unique_id=876312699]
 transform = Transform3D(-0.57357645, 0, 0.819152, 0, 1, 0, -0.819152, 0, -0.57357645, 16, 6, 16)
@@ -463,12 +476,12 @@ colour = "green"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop2" unique_id=1623674470]
 transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
-shape = SubResource("CylinderShape3D_p6cox")
+shape = SubResource("CylinderShape3D_day2g")
 debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
 
 [node name="mesh" type="MeshInstance3D" parent="hoops/hoop2/CollisionShape3D" unique_id=780707522]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
-mesh = SubResource("QuadMesh_35wq6")
+mesh = SubResource("QuadMesh_ktrg7")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop2" unique_id=1718696275]
 
@@ -481,12 +494,12 @@ colour = "yellow"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop3" unique_id=1450558075]
 transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
-shape = SubResource("CylinderShape3D_p6cox")
+shape = SubResource("CylinderShape3D_day2g")
 debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
 
 [node name="mesh" type="MeshInstance3D" parent="hoops/hoop3/CollisionShape3D" unique_id=1707923809]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
-mesh = SubResource("QuadMesh_35wq6")
+mesh = SubResource("QuadMesh_ktrg7")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop3" unique_id=1660519439]
 
@@ -499,12 +512,12 @@ colour = "orange"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="hoops/hoop4" unique_id=1664547433]
 transform = Transform3D(0.49999997, -0.86602545, 0, 0.86602545, 0.49999997, 0, 0, 0, 1, 0, 0, 0)
-shape = SubResource("CylinderShape3D_p6cox")
+shape = SubResource("CylinderShape3D_day2g")
 debug_color = Color(0, 0.3019608, 0.9490196, 0.41960785)
 
 [node name="mesh" type="MeshInstance3D" parent="hoops/hoop4/CollisionShape3D" unique_id=632597998]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
-mesh = SubResource("QuadMesh_35wq6")
+mesh = SubResource("QuadMesh_ktrg7")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="hoops/hoop4" unique_id=1641901991]
 

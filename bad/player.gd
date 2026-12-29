@@ -94,12 +94,6 @@ func _physics_process(delta: float) -> void:
 	direction = ray.to_global(ray.target_position.normalized())
 
 func _unhandled_input(event: InputEvent) -> void:
-	#if event.is_action_pressed("ctrl"):
-		#Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-		#is_capture = true
-	#if event.is_action_released("ctrl"):
-		#Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-		#is_capture = false
 	
 	if event is InputEventMouseMotion:
 		#видно курсор

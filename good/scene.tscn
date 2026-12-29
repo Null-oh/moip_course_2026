@@ -1,3 +1,230 @@
 [gd_scene format=3 uid="uid://dt45vrgfao6"]
 
+[ext_resource type="PackedScene" uid="uid://dodvr2fbrxshq" path="res://good/elements/good_player.tscn" id="1_4ddla"]
+[ext_resource type="Script" uid="uid://cykhn7o86vl1x" path="res://good/scene.gd" id="1_bjc6b"]
+[ext_resource type="PackedScene" uid="uid://2xbetl6hou65" path="res://good/components/input_component.tscn" id="2_6uasp"]
+[ext_resource type="PackedScene" uid="uid://caolt43npos7x" path="res://good/components/object_pool.tscn" id="3_xvrnv"]
+[ext_resource type="Script" uid="uid://cxoq3c7uc0k37" path="res://good/good_spawner.gd" id="4_2w30t"]
+[ext_resource type="PackedScene" uid="uid://cys1hrq72u2a8" path="res://good/good_hud.tscn" id="5_kp1bw"]
+[ext_resource type="PackedScene" uid="uid://b3k0k2tym8c1p" path="res://good/elements/good_hoop.tscn" id="6_sch2u"]
+[ext_resource type="LightmapGIData" uid="uid://doywploubfgvq" path="res://good/baked_light.lmbake" id="8_p0vsm"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6uasp"]
+rough = true
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_xvrnv"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2w30t"]
+lightmap_size_hint = Vector2i(12, 12)
+add_uv2 = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kp1bw"]
+albedo_color = Color(0.3458324, 0.6810851, 0.88526714, 1)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_sch2u"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_l2pho"]
+lightmap_size_hint = Vector2i(106, 116)
+add_uv2 = true
+size = Vector3(20, 1, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bjc6b"]
+albedo_color = Color(0.05712749, 0.6302733, 0.8816405, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_p0vsm"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ng4xu"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ror1a"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_fhqbm"]
+data = PackedVector3Array(-10, 0.5, 0.25, 10, 0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, -0.25, 10, -0.5, -0.25, -10, 0.5, -0.25, -10, -0.5, -0.25, 10, -0.5, -0.25, 10, 0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, 0.25, 10, 0.5, -0.25, 10, -0.5, -0.25, 10, -0.5, 0.25, -10, 0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, -0.25, -10, 0.5, 0.25, -10, -0.5, 0.25, -10, -0.5, -0.25, 10, 0.5, 0.25, -10, 0.5, 0.25, 10, 0.5, -0.25, -10, 0.5, 0.25, -10, 0.5, -0.25, 10, 0.5, -0.25, -10, -0.5, 0.25, 10, -0.5, 0.25, -10, -0.5, -0.25, 10, -0.5, 0.25, 10, -0.5, -0.25, -10, -0.5, -0.25)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8in00"]
+top_radius = 1.0
+bottom_radius = 0.8
+height = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w1dvp"]
+albedo_color = Color(0.05712749, 0.6302733, 0.8816405, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_oj32e"]
+height = 1.0
+radius = 1.0
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_xvrnv"]
+sky_top_color = Color(0.6345433, 0.9260777, 0.97788244, 1)
+sky_horizon_color = Color(1, 0.7529412, 0.8235294, 1)
+ground_bottom_color = Color(0.0020047617, 0.47583318, 0.60333395, 1)
+ground_horizon_color = Color(1, 0.7529412, 0.8235294, 1)
+
+[sub_resource type="Sky" id="Sky_ktrg7"]
+sky_material = SubResource("ProceduralSkyMaterial_xvrnv")
+
+[sub_resource type="Environment" id="Environment_2w30t"]
+background_mode = 2
+sky = SubResource("Sky_ktrg7")
+ambient_light_color = Color(0.66852796, 0.88286144, 0.9999998, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_kp1bw"]
+height = 2.5
+radius = 8.5
+
 [node name="good_scene" type="Node3D" unique_id=674589282]
+script = ExtResource("1_bjc6b")
+
+[node name="statics" type="Node3D" parent="." unique_id=2063293517]
+
+[node name="floor" type="StaticBody3D" parent="statics" unique_id=1313329138]
+collision_layer = 3
+physics_material_override = SubResource("PhysicsMaterial_6uasp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="statics/floor" unique_id=683918315]
+shape = SubResource("WorldBoundaryShape3D_xvrnv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="statics/floor" unique_id=317967468]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
+mesh = SubResource("PlaneMesh_2w30t")
+surface_material_override/0 = SubResource("StandardMaterial3D_kp1bw")
+
+[node name="bounds" type="StaticBody3D" parent="statics" unique_id=1727385649]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="statics/bounds" unique_id=1285299294]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -20, 0, 0)
+shape = SubResource("WorldBoundaryShape3D_sch2u")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="statics/bounds" unique_id=1012731942]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 20, 0, 0)
+shape = SubResource("WorldBoundaryShape3D_sch2u")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="statics/bounds" unique_id=1580291589]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, 1, -1, -4.371139e-08, 0, 4.371139e-08, -1, -4.371139e-08, 0, 0, 20)
+shape = SubResource("WorldBoundaryShape3D_sch2u")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="statics/bounds" unique_id=772365017]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0, 0, -20)
+shape = SubResource("WorldBoundaryShape3D_sch2u")
+debug_color = Color(0.60964704, 0.36284256, 1, 0.41960785)
+
+[node name="pool" type="StaticBody3D" parent="statics" unique_id=1294831639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="statics/pool" unique_id=1193243211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.75)
+mesh = SubResource("BoxMesh_l2pho")
+surface_material_override/0 = SubResource("StandardMaterial3D_bjc6b")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="statics/pool" unique_id=1279316518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9.75)
+shape = SubResource("ConcavePolygonShape3D_p0vsm")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="statics/pool" unique_id=605916509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.75)
+mesh = SubResource("BoxMesh_l2pho")
+surface_material_override/0 = SubResource("StandardMaterial3D_bjc6b")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="statics/pool" unique_id=2096559372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.75)
+shape = SubResource("ConcavePolygonShape3D_ng4xu")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="statics/pool" unique_id=1558985894]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.75, 0, 0)
+mesh = SubResource("BoxMesh_l2pho")
+surface_material_override/0 = SubResource("StandardMaterial3D_bjc6b")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="statics/pool" unique_id=1069640019]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.75, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_ror1a")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="statics/pool" unique_id=1454224189]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.75, 0, 0)
+mesh = SubResource("BoxMesh_l2pho")
+surface_material_override/0 = SubResource("StandardMaterial3D_bjc6b")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="statics/pool" unique_id=335734391]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.75, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_fhqbm")
+
+[node name="postament" type="StaticBody3D" parent="statics" unique_id=1217177547]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="statics/postament" unique_id=433314986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 17)
+mesh = SubResource("CylinderMesh_8in00")
+surface_material_override/0 = SubResource("StandardMaterial3D_w1dvp")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="statics/postament" unique_id=1280546627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49999952, 17)
+shape = SubResource("CylinderShape3D_oj32e")
+
+[node name="player" parent="." unique_id=1026710318 instance=ExtResource("1_4ddla")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1735244, 16.895163)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1999579109]
+environment = SubResource("Environment_2w30t")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=1271425399]
+transform = Transform3D(0.8405158, 0.27428025, -0.46722963, 0, 0.86238617, 0.50625104, 0.541787, -0.425512, 0.72484916, 0, 7.685425, 0)
+light_color = Color(1, 0.84530526, 0.49425542, 1)
+light_bake_mode = 1
+sky_mode = 1
+
+[node name="InputComponent" parent="." unique_id=1372076464 node_paths=PackedStringArray("player", "hud", "ray", "throw_spot", "object_pool", "balls_node") instance=ExtResource("2_6uasp")]
+player = NodePath("../player")
+hud = NodePath("../hud")
+ray = NodePath("../player/Camera3D/RayCast3D")
+throw_spot = NodePath("../player/Camera3D/throw_spot")
+object_pool = NodePath("../ObjectPool")
+balls_node = NodePath("../balls")
+speed = 15.0
+jump_velocity = 4.8
+
+[node name="ObjectPool" parent="." unique_id=1969133593 instance=ExtResource("3_xvrnv")]
+
+[node name="safe" parent="ObjectPool" index="0" unique_id=289699646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8.401214, 0)
+
+[node name="good_spawner" type="Area3D" parent="." unique_id=2096679893]
+script = ExtResource("4_2w30t")
+green = 550
+red = 550
+orange = 550
+yellow = 550
+
+[node name="area" type="CollisionShape3D" parent="good_spawner" unique_id=72800194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+shape = SubResource("CylinderShape3D_kp1bw")
+debug_color = Color(0.7706806, 0, 0.34710264, 0.41960785)
+
+[node name="balls" type="Node3D" parent="." unique_id=1357949610]
+
+[node name="hud" parent="." unique_id=1310924797 instance=ExtResource("5_kp1bw")]
+
+[node name="hoops" type="Node3D" parent="." unique_id=284208951]
+
+[node name="hoop" parent="hoops" unique_id=1379211633 instance=ExtResource("6_sch2u")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -16, 6, 16)
+
+[node name="hoop2" parent="hoops" unique_id=310614657 instance=ExtResource("6_sch2u")]
+transform = Transform3D(-0.57357645, 0, 0.819152, 0, 1, 0, -0.819152, 0, -0.57357645, 16, 6, 16)
+colour = "green"
+
+[node name="hoop3" parent="hoops" unique_id=1462659423 instance=ExtResource("6_sch2u")]
+transform = Transform3D(0.7071067, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, 0.7071067, -16, 6, -16)
+colour = "yellow"
+
+[node name="hoop4" parent="hoops" unique_id=862347856 instance=ExtResource("6_sch2u")]
+transform = Transform3D(-0.5735764, 0, -0.8191519, 0, 1, 0, 0.8191519, 0, -0.5735764, 16, 6, -16)
+colour = "orange"
+
+[node name="LightmapGI" type="LightmapGI" parent="." unique_id=1332141117]
+generate_probes_subdiv = 3
+light_data = ExtResource("8_p0vsm")
+
+[editable path="player"]
+[editable path="ObjectPool"]
